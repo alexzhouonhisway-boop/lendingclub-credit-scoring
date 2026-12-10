@@ -211,4 +211,6 @@ credit-scoring-lc/
 ## Disclaimer
 
 This is a personal learning project on a public dataset. It is not a production model and should not be used for real credit decisions.
-后续项目：[模型验证与 IFRS 9 预期信用损失](https://github.com/alexzhouonhisway-boop/lendingclub-model-validation-ifrs9)
+
+
+Follow-up project: [Model validation and IFRS 9 expected credit loss](https://github.com/alexzhouonhisway-boop/lendingclub-model-validation-ifrs9)
